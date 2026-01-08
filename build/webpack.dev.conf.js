@@ -55,6 +55,7 @@ const devWebpackConfig = merge(baseWebpackConfig, {
     open: config.dev.autoOpenBrowser,
    // publicPath: config.dev.assetsPublicPath,
     proxy: config.dev.proxyTable,
+    allowedHosts: 'all',
   },
   plugins: [
     new ESLintPlugin({fix: true}),
